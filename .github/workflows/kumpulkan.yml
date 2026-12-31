@@ -1,0 +1,37 @@
+name: Kumpulkan candle
+
+on:
+  schedule:
+    # Tiap 12 jam. Kraken menyimpan M5 sekitar 2,5 hari, jadi masih aman
+    # kalau satu atau dua jadwal terlewat.
+    - cron: "23 1,13 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kumpulkan
+
+jobs:
+  kumpulkan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest
+      - id: ambil
+        run: python3 kumpulkan.py
+        continue-on-error: true
+      - name: Simpan
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data index.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Candle $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git pull -q --rebase
+          git push -q
+      - name: Laporkan kalau ada pair yang gagal
+        if: steps.ambil.outcome == 'failure'
+        run: exit 1
