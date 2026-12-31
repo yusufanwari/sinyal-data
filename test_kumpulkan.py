@@ -3,6 +3,7 @@ import os
 import tempfile
 import unittest
 
+import isi_emas
 import kumpulkan as k
 
 DAY = 86400
@@ -41,6 +42,21 @@ class Test(unittest.TestCase):
         k.merge(self.root, "M5", {"A": rows(T, T + DAY + 600)})
         self.assertEqual(k.index(self.root, T + DAY + 600)["M5"], ["2023-11-15"])
         self.assertEqual(json.load(open(os.path.join(self.root, "index.json")))["H1"], [])
+
+    def test_trades_become_candles_like_kraken(self):
+        c = isi_emas.candles([("10", 600.1), ("12.5", 700), ("9", 800), ("11", 899.9), ("8", 1500)])
+        self.assertEqual(c[600], ["10", "12.5", "9", "11", 4])
+        self.assertEqual(c[900], ["11", "11", "11", "11", 0])
+        self.assertEqual(c[1500], ["8", "8", "8", "8", 1])
+        self.assertEqual(sorted(c), [600, 900, 1200, 1500])
+
+    def test_gold_months(self):
+        dec = 1_701_388_800     # 1 Des 2023
+        self.assertEqual(k.gold(self.root, rows(dec - 600, dec + 600)), 4)
+        self.assertEqual(k.gold(self.root, rows(dec - 600, dec + 900, "9")), 1)
+        with open(os.path.join(self.root, "emas", "2023-12.csv")) as f:
+            self.assertEqual([x.split(",")[2] for x in f], ["1", "1", "9"])
+        self.assertEqual(k.index(self.root, dec + 900)["EMAS"], ["2023-11"])
 
 
 if __name__ == "__main__":

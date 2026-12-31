@@ -27,7 +27,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data index.json
+          git add data emas index.json
           git diff --cached --quiet && exit 0
           git commit -qm "Candle $(date -u +'%Y-%m-%d %H:%M') UTC"
           git pull -q --rebase

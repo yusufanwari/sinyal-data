@@ -82,6 +82,27 @@ def merge(root, frame, candles):
     return added
 
 
+def gold(root, rows):
+    """Riwayat emas M5 per bulan di emas/YYYY-MM.csv. Mengembalikan jumlah baris baru."""
+    months, added = {}, 0
+    for r in rows:
+        name = datetime.fromtimestamp(r[0], timezone.utc).strftime("%Y-%m")
+        path = os.path.join(root, "emas", name + ".csv")
+        if path not in months:
+            months[path] = read(path)
+        if (r[0], "XAUUSD") not in months[path]:
+            months[path][(r[0], "XAUUSD")] = [str(x) for x in r[1:]]
+            added += 1
+    os.makedirs(os.path.join(root, "emas"), exist_ok=True)
+    for path, have in months.items():
+        with open(path + ".tmp", "w", newline="") as f:
+            w = csv.writer(f, lineterminator="\n")
+            for (t, pair), v in sorted(have.items()):
+                w.writerow([t, pair, *v])
+        os.replace(path + ".tmp", path)
+    return added
+
+
 def index(root, now):
     """File selesai = periodenya lewat dan sudah ada pengambilan sesudahnya."""
     out = {}
@@ -91,6 +112,9 @@ def index(root, now):
         span = ROWS * minutes * 60
         out[frame] = [n for n in names if datetime.strptime(n, "%Y-%m-%d").replace(
             tzinfo=timezone.utc).timestamp() + span <= now]
+    folder, month = os.path.join(root, "emas"), datetime.fromtimestamp(now, timezone.utc).strftime("%Y-%m")
+    out["EMAS"] = sorted(n[:-4] for n in os.listdir(folder)
+                         if n.endswith(".csv") and n[:-4] < month) if os.path.isdir(folder) else []
     with open(os.path.join(root, "index.json"), "w") as f:
         json.dump(out, f, indent=1)
         f.write("\n")
@@ -108,6 +132,8 @@ def main():
                 failed.append(str(e))
                 print("GAGAL", e, file=sys.stderr)
             time.sleep(1.2)
+        if frame == "M5":
+            gold(ROOT, got.get("XAUUSD", []))
         print(frame, "baris baru:", merge(ROOT, frame, got))
     # Kalau ada yang gagal, file jangan diumumkan selesai dulu: percobaan
     # berikutnya masih bisa melengkapinya.
