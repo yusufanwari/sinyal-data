@@ -1,9 +1,12 @@
 {
- "code": 15,
- "name": "3.9",
- "file": "sinyal-3.9.apk",
- "sha256": "84c5e7cd6e2e66e74176da30f9186ae58b46b728ad30c8cb0399eba107f7fbcc",
+ "code": 16,
+ "name": "4.0",
+ "file": "sinyal-4.0.apk",
+ "sha256": "22f1653cb2c5981fad2817cc6cd695d5c5b82e3a630e5abb6a560757ff7374de",
  "notes": [
-  "Keyakinan dan persentase untung di tiap sinyal dan notifikasinya"
+  "Catat posisi yang diikuti di MT5 dan bandingkan hasilnya",
+  "Pengingat geser SL dan tutup untuk posisi yang diikuti",
+  "Batas rugi harian",
+  "Ringkasan harian"
  ]
 }
