@@ -1,10 +1,9 @@
 {
- "code": 14,
- "name": "3.8.3",
- "file": "sinyal-3.8.3.apk",
- "sha256": "4d9847e13898a6deb8930d8e197faf2af04aca1b02eaab6b6061174d135eccd2",
+ "code": 15,
+ "name": "3.9",
+ "file": "sinyal-3.9.apk",
+ "sha256": "84c5e7cd6e2e66e74176da30f9186ae58b46b728ad30c8cb0399eba107f7fbcc",
  "notes": [
-  "Proses pasang kelihatan dan tidak bisa dobel",
-  "Notifikasi kalau update sudah selesai"
+  "Keyakinan dan persentase untung di tiap sinyal dan notifikasinya"
  ]
 }
