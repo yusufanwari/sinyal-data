@@ -1,12 +1,13 @@
 {
- "code": 17,
- "name": "4.1",
- "file": "sinyal-4.1.apk",
- "sha256": "a78c1b15c5f043ffa27761c4129d1c49ad4a69bff2bb982a458c811c0db6ee5c",
+ "code": 18,
+ "name": "4.2",
+ "file": "sinyal-4.2.apk",
+ "sha256": "183ea48ea9b66f3d470dd4bbcaf673dac46a2f0f59f3bd4a9cd72a4148f61bec",
  "notes": [
-  "Peringatan sejam sebelum NFP, CPI dan FOMC",
-  "Kabar gerak emas sejam sesudah berita",
-  "Tanda berita di kartu dan notifikasi sinyal",
-  "Agen belajar dari hasil di dekat berita"
+  "Tidak lagi membuka posisi tepat saat pasar tutup",
+  "Untung rugi berjalan berhenti saat pasar tutup, seperti di MT5",
+  "Harga MT5 bisa disamakan juga saat pasar tutup",
+  "Posisi yang diikuti memakai harga MT5 juga setelah tutup",
+  "Scalping hanya masuk kalau spread paling besar 10% dari SL"
  ]
 }
