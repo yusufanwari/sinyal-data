@@ -1,12 +1,12 @@
 {
- "code": 16,
- "name": "4.0",
- "file": "sinyal-4.0.apk",
- "sha256": "22f1653cb2c5981fad2817cc6cd695d5c5b82e3a630e5abb6a560757ff7374de",
+ "code": 17,
+ "name": "4.1",
+ "file": "sinyal-4.1.apk",
+ "sha256": "a78c1b15c5f043ffa27761c4129d1c49ad4a69bff2bb982a458c811c0db6ee5c",
  "notes": [
-  "Catat posisi yang diikuti di MT5 dan bandingkan hasilnya",
-  "Pengingat geser SL dan tutup untuk posisi yang diikuti",
-  "Batas rugi harian",
-  "Ringkasan harian"
+  "Peringatan sejam sebelum NFP, CPI dan FOMC",
+  "Kabar gerak emas sejam sesudah berita",
+  "Tanda berita di kartu dan notifikasi sinyal",
+  "Agen belajar dari hasil di dekat berita"
  ]
 }
