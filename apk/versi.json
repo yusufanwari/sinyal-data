@@ -1,11 +1,9 @@
 {
- "code": 11,
- "name": "3.8",
- "file": "sinyal-3.8.apk",
- "sha256": "6e09b5cc3841a4fe1351d7cfe6f6ade137b1b01bba63c4bc4024680464e24fce",
+ "code": 12,
+ "name": "3.8.1",
+ "file": "sinyal-3.8.1.apk",
+ "sha256": "dc86aff727b3626f1dab72f39fe8f2d6f58248cb6320a53391e3fa2175bbee88",
  "notes": [
-  "Agen merakit pola sendiri dari 22 pemicu dan 12 syarat, untuk Intraday dan Day",
-  "Tidak membuka posisi kalau perkiraannya rugi",
-  "Cadangan online otomatis ke akun Google di HP"
+  "Tombol cadangan langsung ke halaman Google, lengkap dengan letaknya"
  ]
 }
