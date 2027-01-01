@@ -6,6 +6,7 @@ Arsip candle publik dari Kraken untuk aplikasi Sinyal. Isinya cuma harga pasar.
 - `emas/YYYY-MM.csv`: riwayat panjang emas, candle M5 per bulan. Bulan lama disusun dari semua transaksi PAXG di Kraken dengan `isi_emas.py`.
 - Kolom: waktu buka (detik UTC), pair, open, high, low, close, jumlah transaksi.
 - `index.json`: daftar file yang periodenya sudah selesai.
+- `apk/`: aplikasi Sinyal untuk Android. `versi.json` dibaca aplikasi untuk mengecek versi baru.
 - XAUUSD memakai harga token emas PAXG.
 
 GitHub Actions menambah data tiap 12 jam. Untuk menjalankannya sekarang: tab **Actions**, **Kumpulkan candle**, **Run workflow**.
