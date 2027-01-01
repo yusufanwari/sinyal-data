@@ -1,9 +1,9 @@
 {
- "code": 12,
- "name": "3.8.1",
- "file": "sinyal-3.8.1.apk",
- "sha256": "dc86aff727b3626f1dab72f39fe8f2d6f58248cb6320a53391e3fa2175bbee88",
+ "code": 13,
+ "name": "3.8.2",
+ "file": "sinyal-3.8.2.apk",
+ "sha256": "7307bf5ac6b8b575e5933564761d1b00528a8e6c56dd5d1c006119666d7727cf",
  "notes": [
-  "Tombol cadangan langsung ke halaman Google, lengkap dengan letaknya"
+  "Versi baru dicek tiap jam, jadi notifikasinya lebih cepat"
  ]
 }
