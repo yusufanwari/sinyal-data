@@ -7,6 +7,7 @@ Arsip candle publik dari Kraken untuk aplikasi Sinyal. Isinya cuma harga pasar.
 - Kolom: waktu buka (detik UTC), pair, open, high, low, close, jumlah transaksi.
 - `index.json`: daftar file yang periodenya sudah selesai.
 - `apk/`: aplikasi Sinyal untuk Android. `versi.json` dibaca aplikasi untuk mengecek versi baru.
+- `berita.json`: jam rilis NFP, CPI dan FOMC (waktu New York). Jadwal 2027 dari OMB (NFP, CPI) dan Federal Reserve (FOMC). Diisi tangan: kalau tanggalnya diubah pemerintah AS, file ini harus diubah juga.
 - XAUUSD memakai harga token emas PAXG.
 
 GitHub Actions menambah data tiap 12 jam. Untuk menjalankannya sekarang: tab **Actions**, **Kumpulkan candle**, **Run workflow**.
