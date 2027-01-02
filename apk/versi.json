@@ -1,12 +1,11 @@
 {
- "code": 22,
- "name": "5.3",
- "file": "sinyal-5.3.apk",
- "sha256": "d160304f7854223138d608385e95a24ce51561e97f0752e5c508ad06a4d01989",
+ "code": 23,
+ "name": "5.4",
+ "file": "sinyal-5.4.apk",
+ "sha256": "eda4b9e2f4f5a7099e6edfbe0bbb8d7fb61f62498be14d9958afbaf275e936e0",
  "notes": [
-  "Login Elev8 di Setelan: candle XAUUSD diambil langsung dari broker, sama dengan MT5",
-  "Kraken jadi cadangan dan disamakan sendiri kalau Elev8 sedang tidak bisa dihubungi",
-  "Harga posisi yang tutup sesudah login juga memakai angka Elev8, termasuk di file CSV",
-  "Ada notifikasi kalau login Elev8 habis"
+  "Scalping: tim kedua, Supertrend, masuk kalau 4 dari 4 setelan sepakat, dengan posisi sendiri",
+  "Sinyal Scalping jadi sekitar dua kali lebih sering, dan bisa ada dua posisi bersamaan",
+  "Kartu dan notifikasi menulis mulai berapa persen sinyal itu profit"
  ]
 }
