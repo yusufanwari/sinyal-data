@@ -1,13 +1,12 @@
 {
- "code": 18,
- "name": "4.2",
- "file": "sinyal-4.2.apk",
- "sha256": "183ea48ea9b66f3d470dd4bbcaf673dac46a2f0f59f3bd4a9cd72a4148f61bec",
+ "code": 19,
+ "name": "5.0",
+ "file": "sinyal-5.0.apk",
+ "sha256": "2305a67857abaf3216e0dae2ded4e4dc26c706499f8f95a039e47201d680a359",
  "notes": [
-  "Tidak lagi membuka posisi tepat saat pasar tutup",
-  "Untung rugi berjalan berhenti saat pasar tutup, seperti di MT5",
-  "Harga MT5 bisa disamakan juga saat pasar tutup",
-  "Posisi yang diikuti memakai harga MT5 juga setelah tutup",
-  "Scalping hanya masuk kalau spread paling besar 10% dari SL"
+  "Rumus XAU untuk Day: 7 rumus, masuk kalau minimal 2 sepakat",
+  "Kartu situasi: apa yang ditunggu dan kenapa belum masuk",
+  "Perbaikan: racikan trailing dengan SL sendiri sekarang benar-benar diuji agen",
+  "Keyakinan Day dihitung ulang dari riwayat empat tahun"
  ]
 }
