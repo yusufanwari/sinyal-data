@@ -1,12 +1,12 @@
 {
- "code": 21,
- "name": "5.2",
- "file": "sinyal-5.2.apk",
- "sha256": "e1f563eb3879690ce0d6cd26ec343e6a048dc960aa6e3ff375df4e5ecf19374c",
+ "code": 22,
+ "name": "5.3",
+ "file": "sinyal-5.3.apk",
+ "sha256": "d160304f7854223138d608385e95a24ce51561e97f0752e5c508ad06a4d01989",
  "notes": [
-  "Rumus dan keyakinan diuji ulang dengan candle asli Elev8, Day sampai tahun 2020",
-  "Day: dua rumus yang sepakat boleh berjarak sampai 24 jam, sebelumnya 12 jam",
-  "Scalping dan Intraday: masuk kalau minimal 3 rumus sepakat, sebelumnya 2",
-  "Keyakinan dihitung ulang, Intraday turun jadi rendah karena hasilnya di Elev8 belum pasti"
+  "Login Elev8 di Setelan: candle XAUUSD diambil langsung dari broker, sama dengan MT5",
+  "Kraken jadi cadangan dan disamakan sendiri kalau Elev8 sedang tidak bisa dihubungi",
+  "Harga posisi yang tutup sesudah login juga memakai angka Elev8, termasuk di file CSV",
+  "Ada notifikasi kalau login Elev8 habis"
  ]
 }
