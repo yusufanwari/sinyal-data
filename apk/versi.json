@@ -1,16 +1,12 @@
 {
- "code": 20,
- "name": "5.1",
- "file": "sinyal-5.1.apk",
- "sha256": "7a136d7ab35aa32a7ffa2b604e2ddb754538b08066150a517e74c2e6806b1b67",
+ "code": 21,
+ "name": "5.2",
+ "file": "sinyal-5.2.apk",
+ "sha256": "e1f563eb3879690ce0d6cd26ec343e6a048dc960aa6e3ff375df4e5ecf19374c",
  "notes": [
-  "Rumus Fibonacci 38,2% dan 61,8% untuk Scalping dan Intraday, masuk kalau minimal 2 sepakat",
-  "Keyakinan sekarang pakai persentase, lengkap dengan batas impasnya",
-  "Margin yang ditahan broker untuk leverage 1:1000",
-  "Kartu situasi untuk ketiga gaya, bukan hanya Day",
-  "Teknik agen ikut dipakai akun kalau sudah layak",
-  "Perbaikan: keyakinan Day tidak lagi tercampur posisi teknik lama",
-  "Perbaikan: kartu situasi tidak lagi bilang tren tidak jelas sebelum pindai pertama",
-  "Perbaikan: keterangan di tab Belajar sesuai cara akun memilih teknik"
+  "Rumus dan keyakinan diuji ulang dengan candle asli Elev8, Day sampai tahun 2020",
+  "Day: dua rumus yang sepakat boleh berjarak sampai 24 jam, sebelumnya 12 jam",
+  "Scalping dan Intraday: masuk kalau minimal 3 rumus sepakat, sebelumnya 2",
+  "Keyakinan dihitung ulang, Intraday turun jadi rendah karena hasilnya di Elev8 belum pasti"
  ]
 }
